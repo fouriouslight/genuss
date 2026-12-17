@@ -1,0 +1,6 @@
+:HL["/genuss/_next/static/chunks/2nh68forbkl2g.css","style"]
+:HL["/genuss/_next/static/media/Montserrat_Light-s.p.1fmhi_wal8qnt.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/genuss/_next/static/media/alingkar-s.p.0om7280h2u7_k.otf","font",{"crossOrigin":"","type":"font/otf"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"cocktails","h":96,"c":"$Q2"}]]
+0:{"b":"Gm3DItEOckheQb1Tjlg1E","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
